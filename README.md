@@ -11,3 +11,5 @@ validações, análise de riscos e conformidade com requisitos legais, como a pr
 pessoais. Espera-se que o aluno demonstre capacidade de tomar decisões técnicas fundamentadas,
 propor processos estruturados de verificação e validação e evidenciar, de forma objetiva, que a
 solução atende aos atributos de qualidade estabelecidos para o sistema.
+
+## Arquivo *Index.html* se refere ao código do APP do Projeto
